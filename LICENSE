@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2025 ACS Mobile - Ministério da Saúde do Brasil
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Aviso Legal - Dados de Saúde
+
+Este software foi desenvolvido para uso no Sistema Único de Saúde (SUS) brasileiro 
+e deve ser utilizado em conformidade com:
+
+- Lei Geral de Proteção de Dados (LGPD) - Lei nº 13.709/2018
+- Resolução CFM nº 1.821/2007 sobre prontuários médicos
+- Portaria GM/MS nº 2.073/2011 sobre padrões de interoperabilidade
+- Normas técnicas da Secretaria de Atenção Primária à Saúde (SAPS)
+
+### Responsabilidades
+
+- **Operadores**: Devem seguir protocolos de segurança e privacidade
+- **Administradores**: Devem garantir backup e integridade dos dados
+- **Desenvolvedores**: Devem manter padrões de segurança e criptografia
+
+### Limitações de Responsabilidade
+
+O uso inadequado deste software, incluindo violação de dados pessoais 
+ou não conformidade com regulamentações de saúde, é de responsabilidade 
+exclusiva do usuário final ou organização implementadora.
+
+### Suporte e Atualizações
+
+Este software é mantido pelo Ministério da Saúde em parceria com 
+a comunidade de desenvolvedores. Para suporte técnico, consulte 
+a documentação oficial ou entre em contato através dos canais oficiais.

@@ -1,0 +1,170 @@
+# ACS Mobile - Arquivos e pastas a serem ignorados pelo Git
+
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native
+.expo/
+.expo-shared/
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/gradle/
+android/local.properties
+android/app/release/
+*.keystore
+!debug.keystore
+
+# iOS (futuro)
+ios/build/
+ios/Pods/
+ios/*.xcworkspace
+ios/*.xcuserdata
+
+# Metro
+.metro-health-check*
+
+# Debug
+flipper-rn-addons.json
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+
+# Dependency directories
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+ios/Pods/
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IDEs
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Temporary files
+*.tmp
+*.temp
+
+# SQLite databases (local development)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs e crash reports
+*.crash
+*.ips
+
+# Bundle para distribuição
+*.ipa
+*.apk
+*.aab
+
+# Arquivos de configuração sensíveis
+google-services.json
+GoogleService-Info.plist
+
+# Cache do Gradle
+.gradle/
+
+# Cache do Metro
+.metro/
+
+# Cache do Haste
+.haste_cache/
+
+# Arquivos de backup
+*.bak
+*.backup
+
+# Arquivos temporários do editor
+*~
+\#*\#
+.\#*
+
+# Pasta de build personalizada
+build/
+dist/
+
+# Documentação gerada
+docs/build/
+
+# Coverage reports
+coverage/
+*.lcov
+
+# Storybook build outputs
+storybook-static/
+
+# E2E test artifacts
+e2e/artifacts/
+
+# Detox
+e2e/.detoxrc.json
+
+# Arquivos específicos do projeto
+# (adicionar conforme necessário)
+
+# Chaves e certificados (NUNCA commitar)
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+
+# Configurações locais de desenvolvimento
+local.properties
+gradle.properties
+
+# Arquivos de configuração do simulador
+ios/Simulator/
